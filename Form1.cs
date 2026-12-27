@@ -120,10 +120,7 @@ public partial class Form1 : Form
         CreaBottone("Aggiorna Software (Winget)", 290, 270, Color.Teal).Click += async (s, e) => 
             await EsecutoreComandi.EseguiAsync("cmd.exe", "/c winget upgrade --all --accept-source-agreements", "AGGIORNAMENTO", ScriviConsole);
             
-        CreaBottone("📡 Backup Wi-Fi", 290, 330, Color.DarkMagenta).Click += async (s, e) => 
-            await EsecutoreComandi.EseguiAsync("cmd.exe", $"/c netsh wlan export profile key=clear folder=\"{Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments)}\"", "BACKUP WI-FI", ScriviConsole);
-
-        CreaBottone("⏳ Gestore Avvio (Startup)\nDisabilita avvii automatici", 290, 390, Color.DarkSlateBlue).Click += (s, e) => {
+        CreaBottone("⏳ Gestore Avvio (Startup)\nDisabilita avvii automatici", 290, 330, Color.DarkSlateBlue).Click += (s, e) => {
              ApriFinestraStartup();
         };
 

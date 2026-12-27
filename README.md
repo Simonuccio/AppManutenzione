@@ -22,7 +22,6 @@ Applicazione desktop per Windows che raccoglie in un'unica finestra alcuni strum
 * Riparazione dell'immagine di Windows (`DISM`)
 * Ottimizzazione dei dischi (`defrag`)
 * Aggiornamento dei programmi installati (`winget upgrade --all`)
-* Backup dei profili Wi-Fi in formato XML nella cartella Documenti
 * Gestore avvio: elenca e rimuove i programmi in `HKCU\\...\\Run`
 
 **Energia**
@@ -41,7 +40,6 @@ Applicazione desktop per Windows che raccoglie in un'unica finestra alcuni strum
 * L'app richiede i **privilegi di amministratore** (il manifest li richiede all'avvio): molti comandi, come SFC, DISM e i servizi, non funzionano senza.
 * **L'eliminazione dei file duplicati è definitiva**: i file non passano dal Cestino. Controlla la lista prima di confermare.
 * **Il gestore avvio rimuove la voce dal registro**, non la disattiva in modo reversibile.
-* **Il backup Wi-Fi salva le password in chiaro** (`key=clear`). Non condividere quei file.
 * Le temperature della CPU non sono mostrate: la lettura è disattivata nel codice.
 
 ## Requisiti
